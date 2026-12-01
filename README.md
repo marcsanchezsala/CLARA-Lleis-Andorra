@@ -111,9 +111,6 @@ CLARA-Lleis-Andorra/
 │   ├── convert_to_ollama.py            # Automation script: HuggingFace -> GGUF -> Ollama
 │   ├── _dequant_bnb.py                 # Dequantization utility for bitsandbytes models
 │   └── train_data.jsonl                # Fine-tuning dataset of instruction-response pairs
-├── docs/
-│   ├── CLARA_Document_Tecnic.docx      # Comprehensive technical architecture document
-│   └── CLARA_Guia_Tecnica.docx         # Technical user manual & deployment guide
 ├── .chainlit/                          # Chainlit configuration & localization files
 ├── .gitattributes                      # Git attributes for LFS and line endings
 ├── .gitignore                          # Standard ignore rules (models, virtualenvs, cache, data)
@@ -243,14 +240,6 @@ When a query is entered into the system, the LangGraph engine coordinates the fo
 | `RERANK` | Computes cross-attention relevance scores for top 20 candidates | `BAAI/bge-reranker-v2-m3` |
 | `EVALUATE` | Verifies whether retrieved statutory articles answer the query | Structured Pydantic validation |
 | `GENERATE` | Produces `<think>` reasoning block followed by cited answer in Catalan | `clara` / `Llama-3.1-8B` (temp: `0.2`) |
-
----
-
-## 📚 Technical Documentation
-
-Detailed architectural specifications, evaluation benchmarks, and implementation guides are available in the `docs/` directory:
-- [CLARA Document Tècnic](docs/CLARA_Document_Tecnic.docx): Complete technical dossier covering scraping mechanics, chunking regexes, vector embeddings exploration, and QLoRA hyperparameter tuning.
-- [CLARA Guia Tècnica](docs/CLARA_Guia_Tecnica.docx): Step-by-step administrator and operational deployment handbook.
 
 ---
 
